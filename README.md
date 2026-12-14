@@ -11,10 +11,15 @@ This project requires [pipenv](https://pipenv.pypa.io/en/latest/index.html)
 
 ## Running locally
 
-App uses the Azure Python SDK [DefaultCredentialClass](https://learn.microsoft.com/en-us/python/api/azure-identity/azure.identity.defaultazurecredential?view=azure-python).
+The app authenticates with Azure Identity's [`DefaultAzureCredential`](https://learn.microsoft.com/en-us/python/api/azure-identity/azure.identity.defaultazurecredential?view=azure-python). When running locally, you can use your Azure CLI sign-in:
 
+```sh
+az login
+```
 
-If using a service principal the environment variables used are:
+Then run the app as usual. `DefaultAzureCredential` checks multiple credential sources, so a configured source earlier in its chain (such as service-principal environment variables) may be used instead of the Azure CLI session. The selected identity must have the required Azure permissions for the subscription or resource group.
+
+To authenticate with a service principal instead, set these environment variables:
 
 ```sh
 export AZURE_TENANT_ID="<TENANT_ID>"
