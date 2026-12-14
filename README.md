@@ -48,6 +48,10 @@ export LOGURU_LEVEL="DEBUG"
 pipenv run pytest -v
 ```
 
+## Dependency security
+
+GitHub Actions audits the locked Python dependencies nightly at 03:00 UTC and on pushes to `main`. If vulnerabilities are found, it creates or updates an issue assigned to the repository owner and fails the workflow run. Use the **Nightly dependency vulnerability scan** workflow to run the check manually.
+
 ## Roadmap
 
 - handle paging
