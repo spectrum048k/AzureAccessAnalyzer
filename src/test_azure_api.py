@@ -1,7 +1,21 @@
 import datetime
+import builtins
+import http.client
 
 from azure.azure_api import AzureAPI
 from azure.azure_activity_logs import AzureActivityLogs
+
+
+def test_init_does_not_enable_http_request_debugging(monkeypatch):
+    monkeypatch.setattr(http.client.HTTPConnection, "debuglevel", 0)
+    monkeypatch.setattr(http.client.HTTPSConnection, "debuglevel", 0)
+    monkeypatch.setattr(http.client, "print", builtins.print, raising=False)
+
+    AzureAPI()
+
+    assert http.client.HTTPConnection.debuglevel == 0
+    assert http.client.HTTPSConnection.debuglevel == 0
+    assert http.client.print is builtins.print
 
 
 def test_is_valid_guid_true():
