@@ -34,19 +34,20 @@
         },
         "azure-core": {
             "hashes": [
-                "sha256:dec36dfc8eb0b052a853f30c07437effec2f9e3e1fc8f703d9bdaa5cfc0043d9",
-                "sha256:e9eefc66fc1fde56dab6f04d4e5d12c60754d5a9fa49bdcfd8534fc96ed936bd"
+                "sha256:522b4011e8180b1a3dcd2024396a4e7fe9ac37fb8597db47163d230b5efe892d",
+                "sha256:f46ff5dfcd230f25cf1c19e8a34b8dc08a337b2503e268bb600a16c00db8ad5a"
             ],
-            "markers": "python_version >= '3.7'",
-            "version": "==1.28.0"
+            "markers": "python_version >= '3.10'",
+            "version": "==1.41.0"
         },
         "azure-identity": {
             "hashes": [
-                "sha256:bd700cebb80cd9862098587c29d8677e819beca33c62568ced6d5a8e5e332b82",
-                "sha256:c931c27301ffa86b07b4dcf574e29da73e3deba9ab5d1fe4f445bb6a3117e260"
+                "sha256:27f2bab0b12b159128ea9d8c3b4afeb4b15254f042d8935f031f953b27454e23",
+                "sha256:a6b87817ee08c59e79bc082698b247ab26ee9db368322437acb623fb29b21b13"
             ],
             "index": "pypi",
-            "version": "==1.13.0"
+            "markers": "python_version >= '3.10'",
+            "version": "==1.27.1"
         },
         "certifi": {
             "hashes": [
@@ -451,17 +452,19 @@
         },
         "msal": {
             "hashes": [
-                "sha256:25c9a33acf84301f93d1fdbe9f1a9c60cd38af0d5fffdbfa378138fc7bc1e86b",
-                "sha256:3342e0837a047007f9d479e814b559c3219767453d57920dc40a31986862048b"
+                "sha256:1ba3f419ef75ae01a5367ef4c582bbfc2ee89997446ade053cb2da74aaa58760",
+                "sha256:333d1bd95a4cf81034b187b96077db46d7e501a2e4eb3ccad10e3d842ea92b8b"
             ],
-            "version": "==1.23.0"
+            "markers": "python_version >= '3.10'",
+            "version": "==1.40.0"
         },
         "msal-extensions": {
             "hashes": [
-                "sha256:91e3db9620b822d0ed2b4d1850056a0f133cba04455e62f11612e40f5502f2ee",
-                "sha256:c676aba56b0cce3783de1b5c5ecfe828db998167875126ca4b47dc6436451354"
+                "sha256:96d3de4d034504e969ac5e85bae8106c8373b5c6568e4c8fa7af2eca9dbe6bca",
+                "sha256:c5b0fd10f65ef62b5f1d62f4251d51cbcaf003fcedae8c91b040a488614be1a4"
             ],
-            "version": "==1.0.0"
+            "markers": "python_version >= '3.9'",
+            "version": "==1.3.1"
         },
         "portalocker": {
             "hashes": [
@@ -646,11 +649,11 @@
                 "crypto"
             ],
             "hashes": [
-                "sha256:7a3742debf6b879e912dbb9819ceec1594be812452b78c5f2e2dfc56564954f8",
-                "sha256:b11c5f9791d7bf51c2b39a81ed669f6b2dbbd669df2942f6c60167e9e3d1abe4"
+                "sha256:42d59d631f7768a1028a64c7ff581a9bf7519804daf91fc5b6c56e30eec5e193",
+                "sha256:4f259e80cdfb6b3fc18a7de51fd1ef9ec79652f25019bae68975ca2468a34df8"
             ],
             "markers": "python_version >= '3.9'",
-            "version": "==2.15.0"
+            "version": "==2.15.1"
         },
         "requests": {
             "hashes": [
