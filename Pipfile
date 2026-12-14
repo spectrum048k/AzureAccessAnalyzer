@@ -4,16 +4,16 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
-setuptools = "*"
-wheel = "*"
-loguru = "*"
-requests = "*"
-typer = "*"
-azure-identity = "*"
+setuptools = "==84.2.1"
+wheel = "==0.48.0"
+loguru = "==0.8.0"
+requests = "==2.34.2"
+typer = "==0.29.3"
+azure-identity = "==1.27.1"
 
 [dev-packages]
-pytest = "*"
-black = "*"
+pytest = "==9.2.0"
+black = "==26.12.0"
 
 [requires]
 python_version = "3.11"
