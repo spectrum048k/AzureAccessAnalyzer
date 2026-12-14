@@ -12,14 +12,6 @@ class AzureAPI:
     # Note: Azure REST API is used as the Azure Python SDK is not well documented and is inconsistent
     AZURE_REST_API_BASE_URL = "https://management.azure.com"
 
-    def log_requests(self, *args):
-        logger.debug(f"Request {args}")
-
-    def __init__(self):
-        http.client.HTTPConnection.debuglevel = 1
-        http.client.HTTPSConnection.debuglevel = 1
-        http.client.print = self.log_requests
-
     def format_json_object(self, obj):
         return json.dumps(obj, indent=4)
 
