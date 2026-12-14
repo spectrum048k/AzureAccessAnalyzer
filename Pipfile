@@ -6,8 +6,14 @@ name = "pypi"
 [packages]
 setuptools = "*"
 wheel = "*"
+loguru = "*"
+requests = "*"
+typer = "*"
+azure-identity = "*"
 
 [dev-packages]
+pytest = "*"
+black = "*"
 
 [requires]
 python_version = "3.11"
